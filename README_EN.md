@@ -218,6 +218,8 @@ RMII pin mapping (ESP32-P4 GPIO):
 
 Full schematic PDF: [docs/ESP32-P4C6-Module_Schematic_V1.5.pdf](./docs/ESP32-P4C6-Module_Schematic_V1.5.pdf) (carrier compatible with P4C5 / P4C6 modules).
 
+Carrier PCBA 3D model (STEP): [docs/ESP32-P4C6-Module_Carrier_V1.5.step](./docs/ESP32-P4C6-Module_Carrier_V1.5.step), for enclosure and mechanical design.
+
 ### Hardware Revisions
 
 | Date     | Rev  | Notes                                              |
@@ -306,6 +308,7 @@ devboard-esp32p4c6_module/
 - [ESP32-P4C6-Module 使用指南 (CN, includes schematic)](./docs/ESP32-P4C6-Module_UserGuide_CN_20260910.pdf)
 - [ESP32-P4C6-Module Product Manual (CN)](./docs/ESP32-P4C6-Module_Manual_CN.pdf)
 - [ESP32-P4C6-Module carrier schematic V1.5](./docs/ESP32-P4C6-Module_Schematic_V1.5.pdf)
+- [ESP32-P4C6-Module carrier STEP V1.5](./docs/ESP32-P4C6-Module_Carrier_V1.5.step)
 - [PoE Ethernet adapter schematic V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_Schematic_V1.2.pdf)
 - [PoE Ethernet adapter STEP V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_V1.2.step)
 - [C6 wireless co-processor firmware, ESP-Hosted v2.12.9 (C6 only, `0x0`)](./firmware/ESP32-C6_ESP-Hosted_v2.12.9_merged_0x0.bin)

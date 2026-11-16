@@ -216,6 +216,8 @@ RMII 引脚分配（ESP32-P4 GPIO）：
 
 完整原理图 PDF 见 [docs/ESP32-P4C6-Module_Schematic_V1.5.pdf](./docs/ESP32-P4C6-Module_Schematic_V1.5.pdf)（底板兼容 P4C5 / P4C6 模组）。
 
+底板 PCBA 3D 模型（STEP）见 [docs/ESP32-P4C6-Module_Carrier_V1.5.step](./docs/ESP32-P4C6-Module_Carrier_V1.5.step)，可用于外壳与结构设计。
+
 ### 硬件版本
 
 | 日期     | 版本 | 更改内容 |
@@ -305,6 +307,7 @@ devboard-esp32p4c6_module/
 - [ESP32-P4C6-Module User Guide（英文）](./docs/ESP32-P4C6-Module_UserGuide_EN_20260910.pdf)
 - [ESP32-P4C6-Module 产品说明书（中文）](./docs/ESP32-P4C6-Module_Manual_CN.pdf)
 - [ESP32-P4C6-Module 底板原理图 V1.5](./docs/ESP32-P4C6-Module_Schematic_V1.5.pdf)
+- [ESP32-P4C6-Module 底板 STEP V1.5](./docs/ESP32-P4C6-Module_Carrier_V1.5.step)
 - [PoE 以太网转接板原理图 V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_Schematic_V1.2.pdf)
 - [PoE 以太网转接板 STEP V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_V1.2.step)
 - [C6 无线协处理器固件 ESP-Hosted v2.12.9（仅烧 C6 · `0x0`）](./firmware/ESP32-C6_ESP-Hosted_v2.12.9_merged_0x0.bin)
