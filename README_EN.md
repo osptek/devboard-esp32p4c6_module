@@ -245,8 +245,8 @@ Via **MIPI-CSI** (front 24P 0.5 mm / back 15P 1.0 mm Pi-compatible).
 
 | Model | Interface | GitHub | Gitee |
 | ----- | --------- | ------ | ----- |
-| SC2336 | MIPI CSI | [link](https://github.com/osptek/camera-mipi-csi-sc2336) | [link](https://gitee.com/osptek/camera-mipi-csi-sc2336) |
-| OV2710 | MIPI CSI | [link](https://github.com/osptek/camera-mipi-csi-ov2710) | [link](https://gitee.com/osptek/camera-mipi-csi-ov2710) |
+| SC2336 | MIPI CSI | [link](https://github.com/osptek/accessory-camera-mipi-sc2336) | [link](https://gitee.com/osptek/accessory-camera-mipi-sc2336) |
+| OV2710 | MIPI CSI | [link](https://github.com/osptek/accessory-camera-mipi-ov2710) | [link](https://gitee.com/osptek/accessory-camera-mipi-ov2710) |
 
 ---
 
