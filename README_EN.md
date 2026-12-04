@@ -309,6 +309,7 @@ devboard-esp32p4c6_module/
 - [ESP32-P4C6-Module Product Manual (CN)](./docs/ESP32-P4C6-Module_Manual_CN.pdf)
 - [ESP32-P4C6-Module carrier schematic V1.5](./docs/ESP32-P4C6-Module_Schematic_V1.5.pdf)
 - [ESP32-P4C6-Module carrier STEP V1.5](./docs/ESP32-P4C6-Module_Carrier_V1.5.step)
+- [ESP32-P4C6 module footprint (Altium PcbLib)](./docs/ESP32-P4C6-Module_Footprint.PcbLib)
 - [PoE Ethernet adapter schematic V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_Schematic_V1.2.pdf)
 - [PoE Ethernet adapter STEP V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_V1.2.step)
 - [C6 wireless co-processor firmware, ESP-Hosted v2.12.9 (C6 only, `0x0`)](./firmware/ESP32-C6_ESP-Hosted_v2.12.9_merged_0x0.bin)

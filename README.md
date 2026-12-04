@@ -308,6 +308,7 @@ devboard-esp32p4c6_module/
 - [ESP32-P4C6-Module 产品说明书（中文）](./docs/ESP32-P4C6-Module_Manual_CN.pdf)
 - [ESP32-P4C6-Module 底板原理图 V1.5](./docs/ESP32-P4C6-Module_Schematic_V1.5.pdf)
 - [ESP32-P4C6-Module 底板 STEP V1.5](./docs/ESP32-P4C6-Module_Carrier_V1.5.step)
+- [ESP32-P4C6 模组封装（Altium PcbLib）](./docs/ESP32-P4C6-Module_Footprint.PcbLib)
 - [PoE 以太网转接板原理图 V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_Schematic_V1.2.pdf)
 - [PoE 以太网转接板 STEP V1.2](./docs/ESP32-P4C6-Module_PoE-Ethernet-Adapter_V1.2.step)
 - [C6 无线协处理器固件 ESP-Hosted v2.12.9（仅烧 C6 · `0x0`）](./firmware/ESP32-C6_ESP-Hosted_v2.12.9_merged_0x0.bin)
